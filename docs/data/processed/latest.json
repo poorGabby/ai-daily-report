@@ -1,13 +1,28 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T00:45:46.935232",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:07:59.026663",
   "daily_summary": "今日共收集到60条AI领域重要资讯，涵盖技术发布、产品动态、融资等多个维度。",
   "categories": {
     "technology": [
       {
+        "title": "GitHub - backblaze-labs/awesome-video-generation: A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications. · GitHub",
+        "title_zh": "GitHub - backblaze-labs/awesome-video-generation: A curated list of AI video generation APIs, SDKs, and tools including text-to-video, video editing, multimodal generation, diffusion models, and generative AI platforms. Covers commercial services, open source models with APIs, and production-ready infrastructure for developers building video applications. · GitHub",
+        "url": "https://github.com/backblaze-labs/awesome-video-generation",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.840259
+      },
+      {
         "title": "GitHub - jqueryscript/anthropic-claude-timeline: A public timeline of major Anthropic Claude model releases, product updates, and developer platform milestones. · GitHub",
         "title_zh": "GitHub - jqueryscript/anthropic-claude-timeline: A public timeline of major Anthropic Claude model releases, product updates, and developer platform milestones. · GitHub",
-        "url": "https://github.com/jqueryscript/anthropic-claude-timeline",
+        "url": "https://github.com/jqueryscript/anthropic-claude-timeline#start-of-content",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -18,6 +33,21 @@
         "topics": [],
         "source": "tavily",
         "score": 0.82768893
+      },
+      {
+        "title": "A Survey of AI Text-to-Image and AI Text-to-Video Generators",
+        "title_zh": "A Survey of AI Text-to-Image and AI Text-to-Video Generators",
+        "url": "https://arxiv.org/pdf/2311.06329",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.8255897
       },
       {
         "title": "Introducing Meta Llama 3: The most capable openly available LLM to date",
@@ -35,9 +65,9 @@
         "score": 0.8198933
       },
       {
-        "title": "General365: Benchmarking General Reasoning in Large Language Models Across Diverse and Challenging Tasks",
-        "title_zh": "General365: Benchmarking General Reasoning in Large Language Models Across Diverse and Challenging Tasks",
-        "url": "https://arxiv.org/html/2604.11778v1",
+        "title": "A Survey on Generative AI and LLM for Video Generation, Understanding, and Streaming",
+        "title_zh": "A Survey on Generative AI and LLM for Video Generation, Understanding, and Streaming",
+        "url": "https://arxiv.org/html/2404.16038v1",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -47,7 +77,22 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.81449586
+        "score": 0.8092759
+      },
+      {
+        "title": "Generative AI Models for Different Steps in Architectural Design: A Literature Review",
+        "title_zh": "Generative AI Models for Different Steps in Architectural Design: A Literature Review",
+        "url": "https://arxiv.org/html/2404.01335v2",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.8067004
       },
       {
         "title": "The Llama 3 Herd of Models | Research - AI at Meta",
@@ -80,9 +125,9 @@
         "score": 0.8050198
       },
       {
-        "title": "Sora: Creating video from text | OpenAI",
-        "title_zh": "Sora: Creating video from text | OpenAI",
-        "url": "https://openai.com/index/sora",
+        "title": "GitHub - Tencent-Hunyuan/HunyuanVideo: HunyuanVideo: A Systematic Framework For Large Video Generation Model · GitHub",
+        "title_zh": "GitHub - Tencent-Hunyuan/HunyuanVideo: HunyuanVideo: A Systematic Framework For Large Video Generation Model · GitHub",
+        "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -92,12 +137,12 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.80363655
+        "score": 0.80486643
       },
       {
-        "title": "Video generation models as world simulators | OpenAI",
-        "title_zh": "Video generation models as world simulators | OpenAI",
-        "url": "https://openai.com/index/video-generation-models-as-world-simulators",
+        "title": "Introducing the next generation of Claude \\ Anthropic",
+        "title_zh": "Introducing the next generation of Claude \\ Anthropic",
+        "url": "https://www.anthropic.com/news/claude-3-family?trackID=76e5650b-7273-4757-b9f8-7f549c1d64b4",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -107,55 +152,70 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.79549927
-      },
-      {
-        "title": "[2505.21327] MME-Reasoning: A Comprehensive Benchmark for Logical Reasoning in MLLMs",
-        "title_zh": "[2505.21327] MME-Reasoning: A Comprehensive Benchmark for Logical Reasoning in MLLMs",
-        "url": "https://arxiv.org/abs/2505.21327",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.79036856
-      },
-      {
-        "title": "Model Release Notes | OpenAI Help Center",
-        "title_zh": "Model Release Notes | OpenAI Help Center",
-        "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.7892337
-      },
-      {
-        "title": "meta-llama (Meta Llama)",
-        "title_zh": "meta-llama (Meta Llama)",
-        "url": "https://huggingface.co/meta-llama",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.7871142
+        "score": 0.79117644
       }
     ],
     "producthunt": [
+      {
+        "title": "Artificial Intelligence | Product Hunt",
+        "title_zh": "Artificial Intelligence | Product Hunt",
+        "url": "https://www.producthunt.com/topics/artificial-intelligence",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.71472764
+      },
+      {
+        "title": "Alvin AI is live on Product Hunt today! : Alvin AI Discussion Forums | Product Hunt",
+        "title_zh": "Alvin AI is live on Product Hunt today! : Alvin AI Discussion Forums | Product Hunt",
+        "url": "https://www.producthunt.com/p/alvin-ai/alvin-ai-is-live-on-product-hunt-today",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.68846846
+      },
+      {
+        "title": "Jasper: The Best AI Writing Assistant | Product Hunt",
+        "title_zh": "Jasper: The Best AI Writing Assistant | Product Hunt",
+        "url": "https://www.producthunt.com/products/jasper-6",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.68836373
+      },
+      {
+        "title": "100+ AI Startup Ideas: AI Startup Ideas you can build using ChatGPT, GPT3 & more | Product Hunt",
+        "title_zh": "100+ AI Startup Ideas: AI Startup Ideas you can build using ChatGPT, GPT3 & more | Product Hunt",
+        "url": "https://www.producthunt.com/products/100-ai-startup-ideas",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.66725606
+      },
       {
         "title": "gptengineer.app: Chat with AI to build for the web | Product Hunt",
         "title_zh": "gptengineer.app: Chat with AI to build for the web | Product Hunt",
@@ -170,21 +230,6 @@
         "topics": [],
         "source": "tavily",
         "score": 0.6631238
-      },
-      {
-        "title": "Open Source | Product Hunt",
-        "title_zh": "Open Source | Product Hunt",
-        "url": "https://www.producthunt.com/topics/open-source",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.6525736
       },
       {
         "title": "OpenAI: APIs and tools for building AI products | Product Hunt",
@@ -214,7 +259,37 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.64790964
+        "score": 0.6420959
+      },
+      {
+        "title": "😸 The top 5 AI workflow automation tools | Product Hunt",
+        "title_zh": "😸 The top 5 AI workflow automation tools | Product Hunt",
+        "url": "https://www.producthunt.com/newsletters/archive/48672-the-top-5-ai-workflow-automation-tools",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.6338636
+      },
+      {
+        "title": "Best products of December 2026 | Product Hunt",
+        "title_zh": "Best products of December 2026 | Product Hunt",
+        "url": "https://www.producthunt.com/products",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.6218854
       },
       {
         "title": "Search | Product Hunt",
@@ -230,81 +305,6 @@
         "topics": [],
         "source": "tavily",
         "score": 0.62165576
-      },
-      {
-        "title": "The best products in your inbox",
-        "title_zh": "The best products in your inbox",
-        "url": "https://www.producthunt.com/newsletters",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.60754675
-      },
-      {
-        "title": "Product Hunt – The best new products in tech.",
-        "title_zh": "Product Hunt – The best new products in tech.",
-        "url": "https://www.producthunt.com",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.58942103
-      },
-      {
-        "title": "Messaging | Product Hunt",
-        "title_zh": "Messaging | Product Hunt",
-        "url": "https://www.producthunt.com/topics/messaging",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.5875882
-      },
-      {
-        "title": "Artificial Intelligence | Product Hunt",
-        "title_zh": "Artificial Intelligence | Product Hunt",
-        "url": "https://www.producthunt.com/topics/artificial-intelligence",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.5848048
-      },
-      {
-        "title": "Glam AI: Pick a trend, add your photo, and create viral content | Product Hunt",
-        "title_zh": "Glam AI: Pick a trend, add your photo, and create viral content | Product Hunt",
-        "url": "https://www.producthunt.com/products/glam-ai",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.580471
       }
     ],
     "product": [
@@ -339,9 +339,9 @@
         "score": 0.84428066
       },
       {
-        "title": "Notion AI: what it does and what changed",
-        "title_zh": "Notion AI: what it does and what changed",
-        "url": "https://www.aiformortals.co/ai-tools/notion-ai",
+        "title": "Figma AI | AI Wiki",
+        "title_zh": "Figma AI | AI Wiki",
+        "url": "https://aiwiki.ai/wiki/figma_ai",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -351,7 +351,7 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.8413048
+        "score": 0.83788544
       },
       {
         "title": "Figma AI Features and Release Dates: First Draft, Make, Agent, Credits",
@@ -369,9 +369,9 @@
         "score": 0.8370879
       },
       {
-        "title": "Figma AI | AI Wiki",
-        "title_zh": "Figma AI | AI Wiki",
-        "url": "https://aiwiki.ai/wiki/figma_ai",
+        "title": "Notion 3.1 Update | Latest Features for Notion AI, Calendar, & More!",
+        "title_zh": "Notion 3.1 Update | Latest Features for Notion AI, Calendar, & More!",
+        "url": "https://www.youtube.com/watch?v=sZbuaSboXTY",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -381,7 +381,7 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.8230441
+        "score": 0.8255897
       },
       {
         "title": "What’s New – Notion",
@@ -461,36 +461,6 @@
     ],
     "startup": [
       {
-        "title": "A16z just raised $1.7B for AI infrastructure. Here's where it's going. | TechCrunch",
-        "title_zh": "A16z just raised $1.7B for AI infrastructure. Here's where it's going. | TechCrunch",
-        "url": "https://techcrunch.com/video/a16z-just-raised-1-7b-for-ai-infrastructure-heres-where-its-going",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.81669897
-      },
-      {
-        "title": "a16z creates a $1.1B 'Machine Age' fund to 'accelerate the physical buildout of AI' | TechCrunch",
-        "title_zh": "a16z creates a $1.1B 'Machine Age' fund to 'accelerate the physical buildout of AI' | TechCrunch",
-        "url": "https://techcrunch.com/2026/08/28/a16z-creates-a-1-1b-machine-age-fund-to-accelerate-the-physical-buildout-of-ai",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.81167597
-      },
-      {
         "title": "What a16z is actually funding (and what it's ignoring) when it comes to AI infra | TechCrunch",
         "title_zh": "What a16z is actually funding (and what it's ignoring) when it comes to AI infra | TechCrunch",
         "url": "https://techcrunch.com/podcast/what-a16z-is-actually-funding-and-what-its-ignoring-when-it-comes-to-ai-infra",
@@ -536,36 +506,6 @@
         "score": 0.8086723
       },
       {
-        "title": "6 Charts That Show The Big AI Funding Trends Of 2025",
-        "title_zh": "6 Charts That Show The Big AI Funding Trends Of 2025",
-        "url": "https://news.crunchbase.com/ai/big-funding-trends-charts-eoy-2025",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.8079157
-      },
-      {
-        "title": "These 3 Charts Show How Venture Capital Has Concentrated At The Top In 2026",
-        "title_zh": "These 3 Charts Show How Venture Capital Has Concentrated At The Top In 2026",
-        "url": "https://news.crunchbase.com/venture/capital-concentrated-ai-global-q1-2026",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.8062431
-      },
-      {
         "title": "A16z's new $1.1B fund admits hardware is eating the world, too - PitchBook",
         "title_zh": "A16z's new $1.1B fund admits hardware is eating the world, too - PitchBook",
         "url": "https://pitchbook.com/news/articles/a16zs-new-1-1b-fund-admits-hardware-is-eating-the-world-too",
@@ -609,6 +549,66 @@
         "topics": [],
         "source": "tavily",
         "score": 0.80240077
+      },
+      {
+        "title": "The Largest AI Startup Funding Deals Of 2024",
+        "title_zh": "The Largest AI Startup Funding Deals Of 2024",
+        "url": "https://news.crunchbase.com/ai/largest-ai-startup-funding-deals-2024",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.7995989
+      },
+      {
+        "title": "Sector Snapshot: Venture Funding To Foundational AI Startups In Q1 Was Double All Of 2025",
+        "title_zh": "Sector Snapshot: Venture Funding To Foundational AI Startups In Q1 Was Double All Of 2025",
+        "url": "https://news.crunchbase.com/venture/foundational-ai-startup-funding-doubled-openai-anthropic-xai-q1-2026",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.79597545
+      },
+      {
+        "title": "3 Ways AI Is Transforming Venture Capital Investment",
+        "title_zh": "3 Ways AI Is Transforming Venture Capital Investment",
+        "url": "https://news.crunchbase.com/ai/transforming-vc-investment-nikkhoo-navigate",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.79565805
+      },
+      {
+        "title": "3 Ways AI Is Transforming Venture Capital Investment",
+        "title_zh": "3 Ways AI Is Transforming Venture Capital Investment",
+        "url": "https://news.crunchbase.com?p=91489",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.79565805
       }
     ],
     "bigtech": [
@@ -718,9 +718,9 @@
         "score": 0.7762839
       },
       {
-        "title": "Strategy for Microsoft AI | Microsoft Marketplace",
-        "title_zh": "Strategy for Microsoft AI | Microsoft Marketplace",
-        "url": "https://marketplace.microsoft.com/en-hk/product/tierpoint1612993621603.microsoft_ai_strategy",
+        "title": "Amazon and IIT Bombay launch multiyear collaboration - Amazon Science",
+        "title_zh": "Amazon and IIT Bombay launch multiyear collaboration - Amazon Science",
+        "url": "https://www.amazon.science/news-and-features/amazon-and-iit-bombay-launch-multiyear-collaboration",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -730,12 +730,12 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.7745834
+        "score": 0.7713272
       },
       {
-        "title": "Strategy for Microsoft AI | Microsoft Marketplace",
-        "title_zh": "Strategy for Microsoft AI | Microsoft Marketplace",
-        "url": "https://marketplace.microsoft.com/en-in/product/tierpoint1612993621603.microsoft_ai_strategy?page=4&filters=undefined%3Bhuman-resources%3Bundefined%3Bhuman-resources%3Bhuman-resources%3Bcountry-belize&industry=manufacturing-resources&country=US",
+        "title": "AI Strategy Roadmap | Microsoft AI",
+        "title_zh": "AI Strategy Roadmap | Microsoft AI",
+        "url": "https://info.microsoft.com/ww-landing-the-ai-strategy-roadmap.html",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -745,12 +745,12 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.7745834
+        "score": 0.7407374
       },
       {
-        "title": "Amazon and Virginia Tech launch AI and ML research initiative - Amazon Science",
-        "title_zh": "Amazon and Virginia Tech launch AI and ML research initiative - Amazon Science",
-        "url": "https://www.amazon.science/academic-engagements/amazon-and-virginia-tech-launch-ai-and-ml-research-initiative",
+        "title": "Apple unveils next generation of Apple Intelligence, Siri AI, and more - Apple",
+        "title_zh": "Apple unveils next generation of Apple Intelligence, Siri AI, and more - Apple",
+        "url": "https://www.apple.com/newsroom/2026/06/apple-unveils-next-generation-of-apple-intelligence-siri-ai-and-more",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -760,7 +760,7 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.76082844
+        "score": 0.73335636
       }
     ],
     "uxtrend": [
@@ -825,6 +825,21 @@
         "score": 0.82782817
       },
       {
+        "title": "AI in the Design Room: How Artificial Intelligence is Revolutionizing Product Development and Trend…",
+        "title_zh": "AI in the Design Room: How Artificial Intelligence is Revolutionizing Product Development and Trend…",
+        "url": "https://medium.com/@Geniemode/ai-in-the-design-room-how-artificial-intelligence-is-revolutionizing-product-development-and-trend-0d625cbc3ceb",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.8251675
+      },
+      {
         "title": "Cursor, “vibe coding,” and Manus: the UX revolution that AI needs | by Amy Chivavibul | UX Collective",
         "title_zh": "Cursor, “vibe coding,” and Manus: the UX revolution that AI needs | by Amy Chivavibul | UX Collective",
         "url": "https://uxdesign.cc/cursor-vibe-coding-and-manus-the-ux-revolution-that-ai-needs-3d3a0f8ccdfa",
@@ -842,7 +857,7 @@
       {
         "title": "Medium",
         "title_zh": "Medium",
-        "url": "https://medium.com/@krunalkrish123/chatgpt-just-stopped-being-a-text-box-heres-what-gpt-6-actually-changed-90fba076e0d0",
+        "url": "https://resolutesoftware.medium.com/3-useful-instruments-to-enable-your-agentic-ux-turn-user-intent-into-business-outcomes-fb0813bbe410",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -852,12 +867,42 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.79390603
+        "score": 0.80131465
+      },
+      {
+        "title": "Designing for resilient conversations: UX design patterns for AI interfaces",
+        "title_zh": "Designing for resilient conversations: UX design patterns for AI interfaces",
+        "url": "https://medium.com/@think_ui/designing-for-resilient-conversations-ux-design-patterns-for-ai-interfaces-727d6ce74f15",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.79865825
+      },
+      {
+        "title": "Practical UX Patterns for Agent Ecosystems",
+        "title_zh": "Practical UX Patterns for Agent Ecosystems",
+        "url": "https://medium.com/@simantaparidaux/practical-ux-patterns-for-agent-ecosystems-fd86b2f1bd96",
+        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
+        "problem": "解析失败",
+        "applicable": "解析失败",
+        "example": "解析失败",
+        "published_date": null,
+        "votes": 0,
+        "comments": 0,
+        "topics": [],
+        "source": "tavily",
+        "score": 0.7890712
       },
       {
         "title": "Medium",
         "title_zh": "Medium",
-        "url": "https://medium.com/design-bootcamp/what-ux-designers-should-understand-about-ai-agents-ded69d00ebf6",
+        "url": "https://medium.com/@design.pinal/11-product-and-web-design-trends-to-expect-in-2026-c77454b31c2f",
         "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
         "problem": "解析失败",
         "applicable": "解析失败",
@@ -867,52 +912,7 @@
         "comments": 0,
         "topics": [],
         "source": "tavily",
-        "score": 0.7926248
-      },
-      {
-        "title": "Design Principles for AI",
-        "title_zh": "Design Principles for AI",
-        "url": "https://medium.com/ui-for-ai/design-principles-for-ai-21b6fac23b04",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.79101497
-      },
-      {
-        "title": "Medium",
-        "title_zh": "Medium",
-        "url": "https://medium.com/@amarpreetbhatia/ux-design-for-ai-agent-applications-a-practical-guide-ce41a6d545ab",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.78825736
-      },
-      {
-        "title": "Medium",
-        "title_zh": "Medium",
-        "url": "https://medium.com/@kaushik.jv6/design-patterns-in-the-world-of-ai-6d41dd19b932",
-        "summary": "内容解析失败: Error code: 404 - Not found the model moonshot-v1-",
-        "problem": "解析失败",
-        "applicable": "解析失败",
-        "example": "解析失败",
-        "published_date": null,
-        "votes": 0,
-        "comments": 0,
-        "topics": [],
-        "source": "tavily",
-        "score": 0.7826625
+        "score": 0.78099674
       }
     ]
   },
